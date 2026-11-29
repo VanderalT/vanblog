@@ -1,3 +1,16 @@
+/* @link https://utopia.fyi/type/calculator?c=300,10,1.5,1240,10,1.778,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
+
+:root {
+  --step--2: clamp(0.1977rem, 0.3033rem + -0.1363vw, 0.2778rem);
+  --step--1: clamp(0.3515rem, 0.4375rem + -0.1109vw, 0.4167rem);
+  --step-0: clamp(0.625rem, 0.625rem + 0vw, 0.625rem);
+  --step-1: clamp(0.9375rem, 0.882rem + 0.2957vw, 1.1113rem);
+  --step-2: clamp(1.4063rem, 1.2245rem + 0.9695vw, 1.9758rem);
+  --step-3: clamp(2.1094rem, 1.6614rem + 2.3891vw, 3.513rem);
+  --step-4: clamp(3.1641rem, 2.1804rem + 5.246vw, 6.2461rem);
+  --step-5: clamp(4.7461rem, 2.7165rem + 10.8246vw, 11.1055rem);
+}
+
 p {
     color: white;
     font-family: Arial, Helvetica, sans-serif;
@@ -21,6 +34,7 @@ header {
 
 #title-page {
     width: 50%;
+    height: auto;
     align-content: center;
 }
 
@@ -29,12 +43,19 @@ header {
     text-align: center;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 64px;
+}
+
+#title-page h1{
+    font-size: var(--step-4);
+}
+
+#title-page h2{
+    font-size: var(--step-4);
 }
 
 #title-image {
     width: 50%;
-    height: auto;
+    height: 100vh;
     overflow: hidden;
 }
 
@@ -50,12 +71,54 @@ header {
     margin-right: 10%;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
+    font-size: var(--step-2);
 }
 
 .blogimage{
     display: block;
     margin-left: auto;
     margin-right: auto;
+}
+
+.white-paragraph{
+    background-color: white;
+    padding: 30px;
+}
+
+.white-paragraph p{
+    color: black;
+}
+
+.white-paragraph li{
+    color: black;
+}
+
+.black-paragraph{
+    background-color: black;
+    padding: 30px;
+}
+
+.black-paragraph p{
+    color: white;
+}
+
+.black-paragraph li{
+    color: white;
+}
+
+.black-paragraph-center{
+    background-color: black;
+    padding: 30px;
+    align-items: center;
+    text-align: center;
+}
+
+.black-paragraph-center p{
+    color: white;
+}
+
+.black-paragraph-center li{
+    color: white;
 }
 
 footer{
