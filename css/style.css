@@ -1,11 +1,11 @@
 /* @link https://utopia.fyi/type/calculator?c=300,10,1.5,1240,10,1.778,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
 
-* {
+/** {
 outline: 1px solid #f00;
   &:hover {
     outline: 2px solid #f00;
   }
-}
+}*/
 
 :root {
   --step--2: clamp(0.1977rem, 0.3033rem + -0.1363vw, 0.2778rem);
